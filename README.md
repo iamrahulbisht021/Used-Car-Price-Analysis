@@ -71,15 +71,15 @@ The raw file is not included in this repository. Download `cars_data_clean.csv` 
 ```
 .
 ├── notebooks/
-│   └── DAuPyProject.ipynb              # full workflow: cleaning, EDA, mispricing, model
+│   └── code_file.ipynb              # full workflow: cleaning, EDA, mispricing, model
 ├── data/
 │   └── cars_clean_final.csv            # cleaned dataset                          
 ├── report/
-│   └── Used_Car_Price_Analysis_Report_Final.docx
+│   └── Used_Car_Price_Report.pdf
 ├── presentation/
-│   └── Used_Car_Price_Analysis.pptx
+│   └── Used_Car_Price_ppt.pptx
 ├── synopsis/
-│   └── Data_Analytics_using_Python_Synopsis.pdf
+│   └── Synopsis.pdf
 ├── requirements.txt
 └── README.md
 ```
