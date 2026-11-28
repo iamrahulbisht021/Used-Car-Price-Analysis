@@ -71,9 +71,7 @@ The raw file is not included in this repository. Download `cars_data_clean.csv` 
 ```
 .
 ├── notebooks/
-│   └── code_file.ipynb              # full workflow: cleaning, EDA, mispricing, model
-├── data/
-│   └── cars_clean_final.csv            # cleaned dataset                          
+│   └── code_file.ipynb              # full workflow: cleaning, EDA, mispricing, model                        
 ├── report/
 │   └── Used_Car_Price_Report.pdf
 ├── presentation/
