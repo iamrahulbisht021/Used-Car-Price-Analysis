@@ -76,8 +76,6 @@ The raw file is not included in this repository. Download `cars_data_clean.csv` 
 │   └── Used_Car_Price_Report.pdf
 ├── presentation/
 │   └── Used_Car_Price_ppt.pptx
-├── synopsis/
-│   └── Synopsis.pdf
 ├── requirements.txt
 └── README.md
 ```
